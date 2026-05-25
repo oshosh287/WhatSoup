@@ -91,6 +91,9 @@ echo "  ✓ whatsoup-fleet → $REPO_ROOT/deploy/whatsoup-fleet"
 ln -sf "$REPO_ROOT/deploy/scripts/ensure-node-installed.sh" "$BIN_DIR/whatsoup-ensure-node"
 chmod +x "$REPO_ROOT/deploy/scripts/ensure-node-installed.sh"
 echo "  ✓ whatsoup-ensure-node → $REPO_ROOT/deploy/scripts/ensure-node-installed.sh"
+ln -sf "$REPO_ROOT/deploy/whatsoup-auth" "$BIN_DIR/whatsoup-auth"
+chmod +x "$REPO_ROOT/deploy/whatsoup-auth"
+echo "  ✓ whatsoup-auth → $REPO_ROOT/deploy/whatsoup-auth"
 
 # Ensure ~/.local/bin is on PATH
 if ! echo "$PATH" | tr ':' '\n' | grep -qx "$BIN_DIR"; then
